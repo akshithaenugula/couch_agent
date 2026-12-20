@@ -1,0 +1,8 @@
+progress.json
+chat_today.json
+answer.py
+test_answer.py
+coach.bat
+__pycache__/
+.env
+venv/
